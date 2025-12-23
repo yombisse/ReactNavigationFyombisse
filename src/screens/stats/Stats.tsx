@@ -2,6 +2,7 @@ import React, {useState, useEffect} from "react";
 import { View, Text, StyleSheet } from "react-native";
 import Label from "../../components/common/Label";
 import AsyncStorage from "@react-native-async-storage/async-storage";
+import { styles } from "../../components/specific/styles/style";
 
 
 export default function Statistiques(){
@@ -48,7 +49,7 @@ export default function Statistiques(){
             </View>
             
         <View style={styles.mainContainer}>
-            <Label style={styles.title} text={`Total = ${total}`} />
+            <Label style={styles.Stattitle} text={`Total = ${total}`} />
             <Label style={styles.title} text={`Hommes = ${hommes}`} />
             <Label style={styles.title} text={`Femmes = ${femmes}`} />
         </View>
@@ -57,28 +58,3 @@ export default function Statistiques(){
 }
 
 
-const styles = StyleSheet.create({
-    mainContainer:{
-        flex: 1,
-        justifyContent: 'center',
-        alignItems: 'center',
-        gap: 20
-    },
-    titleMain: {
-    fontSize: 24,
-    fontWeight: 'bold',
-    textAlign: 'center',
-    color: 'white'
-  },
-
-  title: {
-    backgroundColor: 'blue',
-    paddingVertical: 10,
-    borderRadius: 10,
-    width: '70%',
-    fontSize: 24,
-    fontWeight: 'bold',
-    color: 'white',
-    textAlign: 'center',
-  },
-})

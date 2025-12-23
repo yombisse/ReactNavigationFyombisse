@@ -5,6 +5,7 @@ import FormPassword from "../../components/specific/Auth/FormPassword";
 import Label from "../../components/common/Label";
 import Button from "../../components/common/Button";
 import AsyncStorage from "@react-native-async-storage/async-storage";
+import { styles } from "../../components/specific/styles/style";
 
 
 
@@ -48,9 +49,9 @@ export default function Formulaire({navigation}){
 
     return(
 
-        <View style={{flex: 1, backgroundColor: '#cbe5ffff'}}>
-            <View style={{ position:'absolute', borderRadius:50, height:'65%', bottom:0, width:'100%', justifyContent: 'center', gap:30, alignItems: 'center', backgroundColor: '#e8f2fcff'}}>
-                <Label style={styles.title} text={'S\'identifier'} />
+        <View style={{flex: 1,alignItems:'center',alignContent:'center', backgroundColor: '#5b8bbbff'}}>
+            <View style={{ marginTop:150, borderRadius:50, height:'65%', bottom:0, width:'90%', justifyContent: 'center', gap:30, alignItems: 'center', backgroundColor: '#ffffff'}}>
+                <Label style={styles.title} text={'Formulaire de connexion'} />
 
                 {message && <Text style={styles.message}>{message}</Text>}
                 {error && <Text style={styles.error}>{error}</Text>}
@@ -97,84 +98,3 @@ export default function Formulaire({navigation}){
 }
 
 
-const styles = StyleSheet.create({
-    icon:{
-        position: 'absolute',
-        right: 10,
-        bottom: 15
-    },
-    iconLeft:{
-        position: 'absolute',
-        left: 0,
-        bottom: 0,
-        borderTopLeftRadius: 10,
-        borderBottomLeftRadius: 10,
-        backgroundColor: '#cbe5ffff',
-        padding: 13
-    },
-    title:{
-        fontSize: 40,
-        fontWeight: 'bold',
-        textDecorationLine: 'underline',
-        marginBottom: 10
-        
-    },
-    message:{
-        fontSize: 15,
-        color: 'green',
-        marginBottom: 10
-    },
-
-    error:{
-        fontSize: 15,
-        color: 'red',
-        marginBottom: 10
-    },
-
-    containerForm:{
-        borderWidth: 2,
-        width: '80%',
-        gap:20,
-        paddingVertical:30,
-        paddingHorizontal:30,
-        borderRadius: 10,
-        marginBottom: 10,
-        borderColor: 'blue'
-        
-    },
-    containerFormName:{
-        position: 'relative'
-    },
-
-    titl:{
-        fontSize: 20,
-        fontWeight: 'semibold',
-        marginBottom:5
-    },
-
-    input:{
-        borderWidth:1,
-        width: '100%',
-        fontSize: 20,
-        fontWeight: 'semibold',
-        borderColor: 'gray',
-        borderRadius: 10,
-        paddingLeft: 50,
-        paddingRight: 34,
-        
-    },
-
-    button:{
-        backgroundColor: 'blue',
-        paddingVertical: 10,
-        paddingHorizontal: 30,
-        borderRadius: 5,
-    },
-
-    buttonTilte:{
-        fontSize: 18,
-        color:'white',
-        fontWeight: 'bold'
-    }
-
-})

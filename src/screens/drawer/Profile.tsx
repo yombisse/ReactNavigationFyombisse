@@ -4,10 +4,11 @@ import Label from "../../components/common/Label";
 import Icone from "../../components/common/Icon";
 import Button from "../../components/common/Button";
 import Photo from "../../components/common/Image";
+import { styles } from "../../components/specific/styles/style";
 
 export default function Profile({navigation}){
 
-    const photo=  'https://randomuser.me/api/portraits/men/11.jpg';
+    const photo=  'https://randomuser.me/api/portraits/men/1.jpg';
 
     return(
         <>
@@ -25,17 +26,17 @@ export default function Profile({navigation}){
                     
                     <View>
         
-                        <Label style={styles.titleMain} text={'Profil'} />
+                        <Label style={styles.titleMain} text={'Profile'} />
                     </View>
                 </View>
             </View>
         
         <View style={{flex: 1, justifyContent: 'center', alignItems: 'center'}}>
-            <Text>Photo</Text>
+            <Text style={styles.title}>Photo de profile</Text>
             <View style={{marginTop: 20}}>
                 <Photo 
                     source={{uri: photo}}
-                    style={styles.photo}
+                    style={styles.photoProfile}
                 />
             </View>
         </View>
@@ -46,18 +47,3 @@ export default function Profile({navigation}){
 
 
 
-const styles = StyleSheet.create({
-    icon:{
-        position: 'absolute',
-        right: 10,
-        bottom: 15
-    },
-    photo:{
-        width: 300, height: 300, borderRadius: 150, borderWidth: 3, borderColor: 'blue'},
-    titleMain: {
-    fontSize: 24,
-    fontWeight: 'bold',
-    textAlign: 'center',
-    color: 'white'
-  }
-})

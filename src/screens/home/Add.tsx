@@ -5,6 +5,7 @@ import Button from "../../components/common/Button";
 import Label from "../../components/common/Label";
 import Icone from "../../components/common/Icon";
 import AsyncStorage from "@react-native-async-storage/async-storage";
+import { styles } from "../../components/specific/styles/style";
 
 export default function AjouterEtudiant({route, navigation}){
 
@@ -66,7 +67,7 @@ export default function AjouterEtudiant({route, navigation}){
                     
                     <View>
         
-                        <Label style={styles.titleMain} text={'Ajout'} />
+                        <Label style={styles.titleMain} text={'Ajouter un nouvel etudiant'} />
                     </View>
                 </View>
             </View>
@@ -137,76 +138,3 @@ export default function AjouterEtudiant({route, navigation}){
 
 
 
-const styles = StyleSheet.create({
-    icon:{
-        position: 'absolute',
-        right: 10,
-        bottom: 15
-    },
-    titleMain: {
-    fontSize: 24,
-    fontWeight: 'bold',
-    textAlign: 'center',
-    color: 'white'
-  },
-    title:{
-        fontSize: 40,
-        fontWeight: 'bold',
-        textDecorationLine: 'underline',
-        marginBottom: 10
-        
-    },
-    message:{
-        fontSize: 18,
-        color: 'green',
-        marginBottom: 10,
-        textAlign: 'center'
-    },
-
-    error:{
-        fontSize: 18,
-        color: 'red',
-        marginBottom: 10,
-        textAlign: 'center'
-    },
-
-    containerForm:{
-        width: '80%',
-        gap:20,
-        borderRadius: 10,
-        marginBottom: 10,
-        borderColor: 'blue'
-        
-    },
-    containerFormName:{
-        position: 'relative'
-    },
-
-    titl:{
-        fontSize: 18,
-        fontWeight: 'bold',
-        marginBottom:5
-    },
-
-    input:{
-        borderWidth:1,
-        width: '100%',
-        fontSize: 18,
-        fontWeight: 'semibold',
-        borderColor: 'gray',
-        borderRadius: 10,
-        padding:10
-    },
-
-    button:{
-        marginTop: 20,
-        padding: 10,
-        backgroundColor: 'blue',
-        borderRadius: 10,
-        alignItems: 'center'
-    },
-    buttonTilte:{
-        color: 'white',
-        fontSize: 18,
-    }
-})
